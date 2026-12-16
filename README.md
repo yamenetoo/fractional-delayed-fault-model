@@ -217,3 +217,9 @@ choice of two *neighbouring* real fault traces (about 30 km apart) for the map.
 Mohamad Yamen Al-Mohamad — Department of Statistics, University of Tabriz, Tabriz, Iran — `yamenmohamad@tabrizu.ac.ir`.
 
 *Forecasts are probabilities, not predictions. This is research code and must not be used for safety decisions.*
+
+## Related seismic research
+
+- [Sismic-V1](https://github.com/yamenetoo/Sismic-V1) — Earthquake catalogue completeness and magnitude-frequency analysis.
+
+If this research is useful to you, consider starring the repository to bookmark it. Feedback and reproducible issue reports are welcome.
