@@ -23,6 +23,15 @@ The repository contains the model, the inference code, a complete statistical va
   <img src="docs/img/schematic.png" alt="Model schematic" width="900">
 </p>
 
+## Research resources
+
+- [Interactive study notebook](fault_study_colab.ipynb) · [Open in Colab](https://colab.research.google.com/github/yamenetoo/fractional-delayed-fault-model/blob/main/fault_study_colab.ipynb)
+- [Batch simulation runner](stats/run_all.py) and [analysis](stats/analyze.py)
+- [Recorded result tables](docs/results/)
+- [Article source](paper/article.tex) and [conference source](paper/conference.tex)
+
+The model is research software, not an operational earthquake warning system. Simulation performance does not establish prospective real-world forecast skill.
+
 ## 1. The model
 
 Let $x_i(t)$ be the stress on fault $i\in\{1,2\}$, $j\neq i$. Between ruptures it solves the Volterra equation
